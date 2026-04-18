@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+*.user
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.nupkg
+
+# SQLite databases (dados locais)
+*.db
+*.db-shm
+*.db-wal
+
+# Visual Studio
+.vs/
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# User secrets
+appsettings.Development.json
